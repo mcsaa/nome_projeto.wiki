@@ -1,17 +1,14 @@
 # 1. Introdução
 
-## 1.1 Propósito
+## 1.1 Propósito do Documento
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Escola X.
 
-## 1.2 Escopo
+## 1.2 Escopo do Projeto
 Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria referente a vida acadêmica dos alunos da escola Centro de Ensino Médio 01 do Gama.
 
 A direção busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
 
 O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.
-
-## 1.3 Visão geral
-Este documento descreve os detalhes sobre as características do software Escola X a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
@@ -35,7 +32,7 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | **diferente do** | método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos |
 | **nosso produto** | é um alternativa gratuita e funcional para o problema existente. |
 
-# 3 Descrições da parte interessada e do usuário
+# 3 Descrições da parte interessada
 ## 3.1 Resumo da parte interessada
 | Nome| Descrição | Responsabilidade |
 | --- | --- | --- |
